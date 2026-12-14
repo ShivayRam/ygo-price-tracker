@@ -4,19 +4,19 @@ card_id,card_name,rarity,sets_count,amazon_price,cardmarket_price,coolstuffinc_p
 14558128,Ash Blossom & Joyous Spring,Secret Rare,1,506.54,10.02,87.19,208.8,7.16,98.04,1713.05
 14558128,Ash Blossom & Joyous Spring,Super Rare,1,506.54,10.02,87.19,208.8,7.16,29.53,515.98
 14558128,Ash Blossom & Joyous Spring,Ultra Rare,3,506.54,10.02,87.19,208.8,7.16,30.43,531.65
-89631146,Blue-Eyes White Dragon,Common,5,68.14,0.38,17.3,103.96,2.97,4.21,73.63
-89631146,Blue-Eyes White Dragon,Duel Terminal Super Parallel Rare,2,68.14,0.38,17.3,103.96,2.97,2303.6,40250.89
-89631146,Blue-Eyes White Dragon,Extra Secret Rare,1,68.14,0.38,17.3,103.96,2.97,0.0,0.0
-89631146,Blue-Eyes White Dragon,Ghost/Gold Rare,1,68.14,0.38,17.3,103.96,2.97,244.44,4271.1
-89631146,Blue-Eyes White Dragon,Gold Rare,2,68.14,0.38,17.3,103.96,2.97,3.97,69.37
-89631146,Blue-Eyes White Dragon,Gold Secret Rare,1,68.14,0.38,17.3,103.96,2.97,44.61,779.47
-89631146,Blue-Eyes White Dragon,Premium Gold Rare,1,68.14,0.38,17.3,103.96,2.97,21.96,383.71
-89631146,Blue-Eyes White Dragon,Prismatic Secret Rare,3,68.14,0.38,17.3,103.96,2.97,580.25,10138.77
-89631146,Blue-Eyes White Dragon,Rare,1,68.14,0.38,17.3,103.96,2.97,103.53,1808.98
-89631146,Blue-Eyes White Dragon,Secret Rare,6,68.14,0.38,17.3,103.96,2.97,46.06,804.84
-89631146,Blue-Eyes White Dragon,Super Rare,3,68.14,0.38,17.3,103.96,2.97,64.86,1133.36
-89631146,Blue-Eyes White Dragon,Ultimate Rare,1,68.14,0.38,17.3,103.96,2.97,17.64,308.22
-89631146,Blue-Eyes White Dragon,Ultra Rare,24,68.14,0.38,17.3,103.96,2.97,274.65,4798.93
+89631146,Blue-Eyes White Dragon,Common,5,68.14,0.38,17.3,103.96,3.15,4.21,73.63
+89631146,Blue-Eyes White Dragon,Duel Terminal Super Parallel Rare,2,68.14,0.38,17.3,103.96,3.15,2303.6,40250.89
+89631146,Blue-Eyes White Dragon,Extra Secret Rare,1,68.14,0.38,17.3,103.96,3.15,0.0,0.0
+89631146,Blue-Eyes White Dragon,Ghost/Gold Rare,1,68.14,0.38,17.3,103.96,3.15,244.44,4271.1
+89631146,Blue-Eyes White Dragon,Gold Rare,2,68.14,0.38,17.3,103.96,3.15,3.97,69.37
+89631146,Blue-Eyes White Dragon,Gold Secret Rare,1,68.14,0.38,17.3,103.96,3.15,44.61,779.47
+89631146,Blue-Eyes White Dragon,Premium Gold Rare,1,68.14,0.38,17.3,103.96,3.15,21.96,383.71
+89631146,Blue-Eyes White Dragon,Prismatic Secret Rare,3,68.14,0.38,17.3,103.96,3.15,580.25,10138.77
+89631146,Blue-Eyes White Dragon,Rare,1,68.14,0.38,17.3,103.96,3.15,103.53,1808.98
+89631146,Blue-Eyes White Dragon,Secret Rare,6,68.14,0.38,17.3,103.96,3.15,46.06,804.84
+89631146,Blue-Eyes White Dragon,Super Rare,3,68.14,0.38,17.3,103.96,3.15,64.86,1133.36
+89631146,Blue-Eyes White Dragon,Ultimate Rare,1,68.14,0.38,17.3,103.96,3.15,17.64,308.22
+89631146,Blue-Eyes White Dragon,Ultra Rare,24,68.14,0.38,17.3,103.96,3.15,274.65,4798.93
 46986415,Dark Magician,Common,6,252.48,0.38,6.81,17.3,4.37,1.96,34.19
 46986415,Dark Magician,Duel Terminal Rare Parallel Rare,2,252.48,0.38,6.81,17.3,4.37,7.39,129.13
 46986415,Dark Magician,Extra Secret Rare,1,252.48,0.38,6.81,17.3,4.37,0.0,0.0
@@ -30,11 +30,11 @@ card_id,card_name,rarity,sets_count,amazon_price,cardmarket_price,coolstuffinc_p
 46986415,Dark Magician,Super Rare,2,252.48,0.38,6.81,17.3,4.37,5.04,87.98
 46986415,Dark Magician,Ultimate Rare,1,252.48,0.38,6.81,17.3,4.37,12.75,222.78
 46986415,Dark Magician,Ultra Rare,17,252.48,0.38,6.81,17.3,4.37,63.2,1104.24
-84211599,Pot of Prosperity,Common,2,30.4,5.67,698.75,698.75,4.19,0.0,0.0
-84211599,Pot of Prosperity,Prismatic Secret Rare,1,30.4,5.67,698.75,698.75,4.19,0.0,0.0
-84211599,Pot of Prosperity,Starlight Rare,1,30.4,5.67,698.75,698.75,4.19,0.0,0.0
-84211599,Pot of Prosperity,Ultra Parallel Rare,1,30.4,5.67,698.75,698.75,4.19,0.0,0.0
-84211599,Pot of Prosperity,Ultra Rare,1,30.4,5.67,698.75,698.75,4.19,0.0,0.0
+84211599,Pot of Prosperity,Common,2,30.4,5.67,698.75,698.75,3.67,0.0,0.0
+84211599,Pot of Prosperity,Prismatic Secret Rare,1,30.4,5.67,698.75,698.75,3.67,0.0,0.0
+84211599,Pot of Prosperity,Starlight Rare,1,30.4,5.67,698.75,698.75,3.67,0.0,0.0
+84211599,Pot of Prosperity,Ultra Parallel Rare,1,30.4,5.67,698.75,698.75,3.67,0.0,0.0
+84211599,Pot of Prosperity,Ultra Rare,1,30.4,5.67,698.75,698.75,3.67,0.0,0.0
 74677426,Red-Eyes Black Dragon,Common,6,47.0,0.38,17.3,52.24,4.37,3.87,67.68
 74677426,Red-Eyes Black Dragon,Duel Terminal Rare Parallel Rare,2,47.0,0.38,17.3,52.24,4.37,483.75,8452.56
 74677426,Red-Eyes Black Dragon,Premium Gold Rare,1,47.0,0.38,17.3,52.24,4.37,9.72,169.84
