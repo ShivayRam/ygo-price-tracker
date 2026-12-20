@@ -1,9 +1,9 @@
 card_id,card_name,rarity,sets_count,amazon_price,cardmarket_price,coolstuffinc_price,ebay_price,tcgplayer_price,avg_set_price_usd,avg_set_price_zar
-14558128,Ash Blossom & Joyous Spring,Common,1,513.71,10.24,88.42,211.76,7.62,27.26,483.05
-14558128,Ash Blossom & Joyous Spring,Premium Gold Rare,1,513.71,10.24,88.42,211.76,7.62,29.25,518.31
-14558128,Ash Blossom & Joyous Spring,Secret Rare,1,513.71,10.24,88.42,211.76,7.62,98.04,1737.28
-14558128,Ash Blossom & Joyous Spring,Super Rare,1,513.71,10.24,88.42,211.76,7.62,29.53,523.27
-14558128,Ash Blossom & Joyous Spring,Ultra Rare,3,513.71,10.24,88.42,211.76,7.62,30.43,539.16
+14558128,Ash Blossom & Joyous Spring,Common,1,513.71,10.43,88.42,211.76,7.09,27.26,483.05
+14558128,Ash Blossom & Joyous Spring,Premium Gold Rare,1,513.71,10.43,88.42,211.76,7.09,29.25,518.31
+14558128,Ash Blossom & Joyous Spring,Secret Rare,1,513.71,10.43,88.42,211.76,7.09,98.04,1737.28
+14558128,Ash Blossom & Joyous Spring,Super Rare,1,513.71,10.43,88.42,211.76,7.09,29.53,523.27
+14558128,Ash Blossom & Joyous Spring,Ultra Rare,3,513.71,10.43,88.42,211.76,7.09,30.43,539.16
 89631146,Blue-Eyes White Dragon,Common,5,69.11,0.38,17.54,105.43,3.01,4.21,74.67
 89631146,Blue-Eyes White Dragon,Duel Terminal Super Parallel Rare,2,69.11,0.38,17.54,105.43,3.01,2303.6,40820.11
 89631146,Blue-Eyes White Dragon,Extra Secret Rare,1,69.11,0.38,17.54,105.43,3.01,0.0,0.0
@@ -30,11 +30,11 @@ card_id,card_name,rarity,sets_count,amazon_price,cardmarket_price,coolstuffinc_p
 46986415,Dark Magician,Super Rare,2,256.06,0.38,6.91,17.54,6.02,5.04,89.22
 46986415,Dark Magician,Ultimate Rare,1,256.06,0.38,6.91,17.54,6.02,12.75,225.93
 46986415,Dark Magician,Ultra Rare,17,256.06,0.38,6.91,17.54,6.02,63.2,1119.86
-84211599,Pot of Prosperity,Common,2,30.83,5.88,708.63,708.63,4.08,0.0,0.0
-84211599,Pot of Prosperity,Prismatic Secret Rare,1,30.83,5.88,708.63,708.63,4.08,0.0,0.0
-84211599,Pot of Prosperity,Starlight Rare,1,30.83,5.88,708.63,708.63,4.08,0.0,0.0
-84211599,Pot of Prosperity,Ultra Parallel Rare,1,30.83,5.88,708.63,708.63,4.08,0.0,0.0
-84211599,Pot of Prosperity,Ultra Rare,1,30.83,5.88,708.63,708.63,4.08,0.0,0.0
+84211599,Pot of Prosperity,Common,2,30.83,5.69,708.63,708.63,3.54,0.0,0.0
+84211599,Pot of Prosperity,Prismatic Secret Rare,1,30.83,5.69,708.63,708.63,3.54,0.0,0.0
+84211599,Pot of Prosperity,Starlight Rare,1,30.83,5.69,708.63,708.63,3.54,0.0,0.0
+84211599,Pot of Prosperity,Ultra Parallel Rare,1,30.83,5.69,708.63,708.63,3.54,0.0,0.0
+84211599,Pot of Prosperity,Ultra Rare,1,30.83,5.69,708.63,708.63,3.54,0.0,0.0
 74677426,Red-Eyes Black Dragon,Common,6,47.67,0.38,17.54,52.98,4.61,3.87,68.64
 74677426,Red-Eyes Black Dragon,Duel Terminal Rare Parallel Rare,2,47.67,0.38,17.54,52.98,4.61,483.75,8572.1
 74677426,Red-Eyes Black Dragon,Premium Gold Rare,1,47.67,0.38,17.54,52.98,4.61,9.72,172.24
