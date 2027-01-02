@@ -1,9 +1,9 @@
 card_id,card_name,rarity,sets_count,amazon_price,cardmarket_price,coolstuffinc_price,ebay_price,tcgplayer_price,avg_set_price_usd,avg_set_price_zar
-14558128,Ash Blossom & Joyous Spring,Common,1,524.03,8.04,90.2,216.01,7.77,27.26,492.75
-14558128,Ash Blossom & Joyous Spring,Premium Gold Rare,1,524.03,8.04,90.2,216.01,7.77,29.25,528.73
-14558128,Ash Blossom & Joyous Spring,Secret Rare,1,524.03,8.04,90.2,216.01,7.77,98.04,1772.18
-14558128,Ash Blossom & Joyous Spring,Super Rare,1,524.03,8.04,90.2,216.01,7.77,29.53,533.79
-14558128,Ash Blossom & Joyous Spring,Ultra Rare,3,524.03,8.04,90.2,216.01,7.77,30.43,550.0
+14558128,Ash Blossom & Joyous Spring,Common,1,524.03,9.38,90.2,216.01,8.32,27.26,492.75
+14558128,Ash Blossom & Joyous Spring,Premium Gold Rare,1,524.03,9.38,90.2,216.01,8.32,29.25,528.73
+14558128,Ash Blossom & Joyous Spring,Secret Rare,1,524.03,9.38,90.2,216.01,8.32,98.04,1772.18
+14558128,Ash Blossom & Joyous Spring,Super Rare,1,524.03,9.38,90.2,216.01,8.32,29.53,533.79
+14558128,Ash Blossom & Joyous Spring,Ultra Rare,3,524.03,9.38,90.2,216.01,8.32,30.43,550.0
 89631146,Blue-Eyes White Dragon,Common,5,70.5,0.38,17.9,107.55,2.89,4.21,76.17
 89631146,Blue-Eyes White Dragon,Duel Terminal Super Parallel Rare,2,70.5,0.38,17.9,107.55,2.89,2303.6,41640.19
 89631146,Blue-Eyes White Dragon,Extra Secret Rare,1,70.5,0.38,17.9,107.55,2.89,0.0,0.0
@@ -35,11 +35,11 @@ card_id,card_name,rarity,sets_count,amazon_price,cardmarket_price,coolstuffinc_p
 84211599,Pot of Prosperity,Starlight Rare,1,31.45,6.31,722.86,722.86,3.07,0.0,0.0
 84211599,Pot of Prosperity,Ultra Parallel Rare,1,31.45,6.31,722.86,722.86,3.07,0.0,0.0
 84211599,Pot of Prosperity,Ultra Rare,1,31.45,6.31,722.86,722.86,3.07,0.0,0.0
-74677426,Red-Eyes Black Dragon,Common,6,48.62,2.3,17.9,54.05,4.88,3.87,70.01
-74677426,Red-Eyes Black Dragon,Duel Terminal Rare Parallel Rare,2,48.62,2.3,17.9,54.05,4.88,483.75,8744.31
-74677426,Red-Eyes Black Dragon,Premium Gold Rare,1,48.62,2.3,17.9,54.05,4.88,9.72,175.7
-74677426,Red-Eyes Black Dragon,Prismatic Secret Rare,1,48.62,2.3,17.9,54.05,4.88,230.0,4157.5
-74677426,Red-Eyes Black Dragon,Rare,1,48.62,2.3,17.9,54.05,4.88,12.71,229.75
-74677426,Red-Eyes Black Dragon,Secret Rare,2,48.62,2.3,17.9,54.05,4.88,48.22,871.54
-74677426,Red-Eyes Black Dragon,Super Rare,2,48.62,2.3,17.9,54.05,4.88,5.42,97.97
-74677426,Red-Eyes Black Dragon,Ultra Rare,12,48.62,2.3,17.9,54.05,4.88,121.66,2199.23
+74677426,Red-Eyes Black Dragon,Common,6,48.62,2.49,17.9,54.05,5.24,3.87,70.01
+74677426,Red-Eyes Black Dragon,Duel Terminal Rare Parallel Rare,2,48.62,2.49,17.9,54.05,5.24,483.75,8744.31
+74677426,Red-Eyes Black Dragon,Premium Gold Rare,1,48.62,2.49,17.9,54.05,5.24,9.72,175.7
+74677426,Red-Eyes Black Dragon,Prismatic Secret Rare,1,48.62,2.49,17.9,54.05,5.24,230.0,4157.5
+74677426,Red-Eyes Black Dragon,Rare,1,48.62,2.49,17.9,54.05,5.24,12.71,229.75
+74677426,Red-Eyes Black Dragon,Secret Rare,2,48.62,2.49,17.9,54.05,5.24,48.22,871.54
+74677426,Red-Eyes Black Dragon,Super Rare,2,48.62,2.49,17.9,54.05,5.24,5.42,97.97
+74677426,Red-Eyes Black Dragon,Ultra Rare,12,48.62,2.49,17.9,54.05,5.24,121.66,2199.23
